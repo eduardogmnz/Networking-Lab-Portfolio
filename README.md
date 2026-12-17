@@ -26,6 +26,12 @@ The projects are based on networking labs provided by NGT Academy, supplemented 
 
 \- VLAN configuration and segmentation
 
+\- IEEE 802.1Q trunking
+
+\- EtherChannel and LACP
+
+\- DHCP and IP addressing
+
 \- Network troubleshooting
 
 \- Network security
@@ -33,6 +39,10 @@ The projects are based on networking labs provided by NGT Academy, supplemented 
 \- Configuration backup and restoration
 
 \- Network implementation and validation
+
+\- Technical documentation
+
+\- Git version control
 
 
 
@@ -50,17 +60,19 @@ The projects are based on networking labs provided by NGT Academy, supplemented 
 
 \- Git and GitHub
 
+\- Draw.io (diagrams.net)
+
 
 
 \## Project Directory
 
 
 
-| ID | Project | Status |
+| ID | Project | Description | Status |
 
-|---|---|---|
+|---|---|---|---|
 
-| 001 | \[Cisco Switch Infrastructure Upgrade](./001-Switch-Upgrade/) | In Progress |
+| 001 | \[Cisco Switch Infrastructure Upgrade](./001-Switch-Upgrade/) | Migration from a Cisco Catalyst 2960 to a Catalyst 3560 multilayer switch | Completed |
 
 
 
@@ -68,7 +80,7 @@ The projects are based on networking labs provided by NGT Academy, supplemented 
 
 
 
-Each project includes:
+Projects include relevant documentation and supporting evidence, such as:
 
 
 
@@ -76,13 +88,15 @@ Each project includes:
 
 \- Initial network topology
 
-\- Pre-implementation verification
+\- Configuration backups
 
 \- Configuration and implementation procedures
 
 \- Troubleshooting and resolutions
 
 \- Post-implementation verification
+
+\- Final network topology
 
 \- Supporting screenshots and configurations
 
@@ -95,4 +109,16 @@ Each project includes:
 
 
 This portfolio serves as a record of my continued technical development in networking, IT infrastructure, and cybersecurity.
+
+
+
+My objective is to strengthen my practical networking skills while demonstrating my ability to implement, troubleshoot, verify, and document network infrastructure.
+
+
+
+\## Acknowledgments
+
+
+
+The guided networking labs documented in this repository are based on training provided by NGT Academy.
 
