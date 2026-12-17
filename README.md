@@ -29,7 +29,6 @@ The projects are based on networking labs provided by NGT Academy, supplemented 
 * Cisco routers and switches
 * Windows PowerShell
 * Git and GitHub
-* Draw.io (diagrams.net)
 
 ## Project Directory
 
