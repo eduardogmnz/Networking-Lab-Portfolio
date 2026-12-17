@@ -33,14 +33,9 @@ The projects are based on networking labs provided by NGT Academy, supplemented 
 
 ## Project Directory
 
-
-
-|ID|Project|Description|Status|
-
-|---|---|---|---|
-
-|001|\[Cisco Switch Infrastructure Upgrade](./001-Switch-Upgrade/)|Migration from a Cisco Catalyst 2960 to a Catalyst 3560 multilayer switch|Completed|
-
+| ID | Project | Description | Status |
+| --- | --- | --- | --- |
+| 001 | [Cisco Switch Infrastructure Upgrade](./001-Switch-Upgrade/) | Migration from a Cisco Catalyst 2960 to a Catalyst 3560 multilayer switch | Completed |
 
 
 ## Documentation Approach
