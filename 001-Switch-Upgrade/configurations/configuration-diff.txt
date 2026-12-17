@@ -1,0 +1,20 @@
+diff --git a/2960-original-config.txt b/3560-updated-config.txt
+index 75e5572..7510414 100644
+--- a/2960-original-config.txt
++++ b/3560-updated-config.txt
+@@ -200,12 +200,15 @@ interface FastEthernet0/23
+ !
+ interface FastEthernet0/24
+  description Trunk to Router
++ switchport trunk encap dot1q
+  switchport mode trunk
+ !
+ interface GigabitEthernet0/1
++ switchport trunk encap dot1q 
+  switchport mode trunk
+ !
+ interface GigabitEthernet0/2
++ switchport trunk encap dot1q 
+  switchport mode trunk
+ !
+ interface Vlan1
