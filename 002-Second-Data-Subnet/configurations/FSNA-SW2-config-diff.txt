@@ -1,0 +1,14 @@
+diff --git a/FSNA-SW2-original-config.txt b/FSNA-SW2-final-config.txt
+index 03994d1..ba1334b 100644
+--- a/FSNA-SW2-original-config.txt
++++ b/FSNA-SW2-final-config.txt
+@@ -39,7 +39,8 @@ interface FastEthernet0/2
+ !
+ interface FastEthernet0/3
+  description Access Port
+- switchport access vlan 200
++ switchport access vlan 220
++ switchport mode access
+  switchport voice vlan 150
+  spanning-tree portfast
+  mls qos trust cos

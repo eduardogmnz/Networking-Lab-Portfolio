@@ -1,0 +1,36 @@
+diff --git a/FSNA-RTR-original-config.txt b/FSNA-RTR-final-config.txt
+index 44c8094..2a61701 100644
+--- a/FSNA-RTR-original-config.txt
++++ b/FSNA-RTR-final-config.txt
+@@ -10,6 +10,8 @@ enable secret 5 <REDACTED>
+ !
+ ip dhcp excluded-address 192.168.150.1 192.168.150.50
+ ip dhcp excluded-address 192.168.200.1 192.168.200.50
++ip dhcp excluded-address 192.168.220.1 192.168.220.50
++ip dhcp excluded-address 192.168.220.100 192.168.220.254
+ !
+ ip dhcp pool VOICE
+  network 192.168.150.0 255.255.255.0
+@@ -20,6 +22,10 @@ ip dhcp pool DATA
+  network 192.168.200.0 255.255.255.0
+  default-router 192.168.200.1
+  dns-server 8.8.8.8
++ip dhcp pool DATA220
++ network 192.168.220.0 255.255.255.0
++ default-router 192.168.220.1
++ dns-server 8.8.8.8
+ !
+ !
+ !
+@@ -102,6 +108,11 @@ interface GigabitEthernet0/0.200
+  ip address 192.168.200.1 255.255.255.0
+  ip nat inside
+ !
++interface GigabitEthernet0/0.220
++ encapsulation dot1Q 220
++ ip address 192.168.220.1 255.255.255.0
++ ip nat inside
++!
+ interface GigabitEthernet0/1
+  description 100Mbps Internet
+  bandwidth 100000
