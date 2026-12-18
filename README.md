@@ -12,12 +12,18 @@ The projects are based on networking labs provided by NGT Academy, supplemented 
 * Network infrastructure upgrades
 * Routing and switching
 * VLAN configuration and segmentation
+* IPv4 addressing and subnetting
 * IEEE 802.1Q trunking
-* EtherChannel and LACP
-* DHCP and IP addressing
+* Inter-VLAN routing (Router-on-a-Stick)
+* EtherChannel and LACP verification
+* DHCP configuration and verification
+* DNS connectivity verification
+* NAT and PAT
+* CBAC firewall inspection verification
 * Network troubleshooting
 * Network security
 * Configuration backup and restoration
+* Configuration change analysis
 * Network implementation and validation
 * Technical documentation
 * Git version control
@@ -32,10 +38,11 @@ The projects are based on networking labs provided by NGT Academy, supplemented 
 
 ## Project Directory
 
-| ID | Project | Description | Status |
-| --- | --- | --- | --- |
-| 001 | [Cisco Switch Infrastructure Upgrade](./001-Switch-Upgrade/) | Migration from a Cisco Catalyst 2960 to a Catalyst 3560 multilayer switch | Completed |
-| 002 | [Second Data Subnet](./002-Second-Data-Subnet/) | VLAN expansion, router-on-a-stick, DHCP, NAT and connectivity verification | Completed |
+|ID|Project|Description|Status|
+|-|-|-|-|
+|001|[Cisco Switch Infrastructure Upgrade](./001-Switch-Upgrade/)|Migration from a Cisco Catalyst 2960 to a Catalyst 3560 multilayer switch|Completed|
+|002|[Second Data Subnet](./002-Second-Data-Subnet/)|VLAN expansion, router-on-a-stick, DHCP, NAT and connectivity verification|Completed|
+
 
 
 ## Documentation Approach
